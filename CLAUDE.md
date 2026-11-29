@@ -41,7 +41,7 @@ dist/                       # Build output (tsdown): index.mjs (ESM) + type decl
 
 ## Code patterns
 
-- **Node version**: 24 (see `.node-version`)
+- **Node version**: 26 (see `.node-version`)
 - **Package runner**: use `pnpx` instead of `npx`
 - **Module format**: ESM (`"type": "module"`)
 - **Build**: tsdown, ESM-only (`dist/index.mjs` + `dist/index.d.mts`)
