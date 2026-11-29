@@ -12,7 +12,7 @@ updates:
     schedule:
       interval: weekly
     ignore:
-      # Track the Node.js runtime major (24.x, see .node-version / engines).
+      # Track the Node.js runtime major (see .node-version / engines).
       # Bump deliberately when the runtime moves to a new major.
       - dependency-name: "@types/node"
         update-types:
